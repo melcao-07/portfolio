@@ -58,7 +58,8 @@ nav li a:hover{background:rgba(255,255,255,.14)}
 .fig span{font-size:15px;color:var(--soft)}
 
 /* work */
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));column-gap:clamp(24px,4vw,56px);margin-bottom:40px}
+.grid{columns:2 340px;column-gap:clamp(24px,4vw,56px);margin-bottom:40px}
+.grid>.job{break-inside:avoid;min-width:0}
 .sub{font-size:15px;font-weight:600;border-bottom:2px solid var(--ink);padding-bottom:8px;margin:0 0 4px}
 .job{border-bottom:1px solid var(--line);padding:18px 0}
 .job .top{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:baseline}
@@ -308,7 +309,7 @@ body.page .ph{background:repeating-linear-gradient(135deg,#efe8d6 0 14px,transpa
 .shot .note-txt a{color:#1d3fd1}
 .job-pics{display:grid;grid-template-columns:repeat(auto-fill,minmax(120px,1fr));gap:12px;margin-top:14px}
 .job-pics figure{margin:0}
-.job-pics img{width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 30%;background:#fff;padding:6px;box-shadow:2px 5px 10px rgba(0,0,0,.2)}
+.job-pics img{box-sizing:border-box;width:100%;aspect-ratio:1;object-fit:cover;object-position:50% 30%;background:#fff;padding:6px;box-shadow:2px 5px 10px rgba(0,0,0,.2)}
 .job-pics figcaption{font-size:12.5px;line-height:1.35;margin-top:6px;color:#555}
 /* home v5: 4 main objects, writing + arts as small extras by off hours */
 @media(min-width:901px){
